@@ -1,8 +1,8 @@
 {
   "address": "celestiavaloper1m7xh6ms0cxhguzgfjnagx4nrzem8hf68qzdf7f",
-  "moniker": "ECAD Infra",
+  "moniker": "ECAD Infra (closing Jan 15, redelegate)",
   "identity": "B02580F69DB114CF",
-  "description": "Since 2018, the ECAD Infra team has delivered high-throughput public RPC and validator infrastructure using redundant bare-metal hardware in premier data centres to eliminate single-cloud risk and keep enterprises, communities and builders online.",
+  "description": "ECAD Infra is winding down this validator and will stop validating on January 15, 2027. Please redelegate your TIA to another validator before then. Redelegation is instant and has no unbonding period. Thank you for your support.",
   "website": "https://ecadinfra.com/",
   "security_contact": "ops@ecadinfra.com"
 }
